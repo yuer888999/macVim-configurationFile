@@ -1,0 +1,33 @@
+
+
+
+call plug#begin('~/.vim/plugged')
+
+Plug 'mattn/emmet-vim'
+
+Plug 'yggdroot/indentline'
+
+Plug 'vim-airline/vim-airline'
+Plug 'vim-airline/vim-airline-themes'
+
+Plug 'preservim/nerdtree'
+
+Plug 'dracula/vim', { 'as': 'dracula' }
+
+Plug 'flazz/vim-colorschemes'
+
+Plug 'ap/vim-css-color'
+
+
+
+call plug#end()
+
+
+
+
+
+
+
+
+
+
